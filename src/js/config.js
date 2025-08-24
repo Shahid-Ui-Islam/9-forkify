@@ -1,0 +1,1 @@
+export const key = '7e71632372814b23b572fd842a230898';
